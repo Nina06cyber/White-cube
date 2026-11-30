@@ -397,6 +397,9 @@ footer {
     cursor: pointer;
 }
 
+/* =========================================================
+   PAGE 1 : EXPOSITION DE SARAH BURTON
+   ========================================================= */
 .expo-main-title {
     text-align: center;
     font: italic 700 18px 'Playfair Display', Georgia, serif;
@@ -418,17 +421,11 @@ footer {
     margin-bottom: 18px;
 }
 
-.framed-artwork .main-art {
-    display: none;
+.framed-artwork img {
+    display: block;
     width: 100%;
     height: 360px;
     object-fit: cover;
-}
-
-#art-1:checked ~ .framed-artwork .art-1,
-#art-2:checked ~ .framed-artwork .art-2,
-#art-3:checked ~ .framed-artwork .art-3 {
-    display: block;
 }
 
 .artwork-thumbnails {
@@ -448,28 +445,26 @@ footer {
 }
 
 .thumb-btn:hover,
-#art-1:checked ~ .artwork-thumbnails .thumb-1,
-#art-2:checked ~ .artwork-thumbnails .thumb-2,
-#art-3:checked ~ .artwork-thumbnails .thumb-3 {
+.thumb-btn.active {
     opacity: 1;
     transform: translateY(-2px);
 }
 
-.thumb-1 img {
+.thumb-btn:nth-child(1) img {
     display: block;
     width: 105px;
     height: 75px;
     object-fit: cover;
 }
 
-.thumb-2 img {
+.thumb-btn:nth-child(2) img {
     display: block;
     width: 70px;
     height: 98px;
     object-fit: cover;
 }
 
-.thumb-3 img {
+.thumb-btn:nth-child(3) img {
     display: block;
     width: 70px;
     height: 112px;
@@ -528,6 +523,9 @@ footer {
     text-decoration: underline;
 }
 
+/* =========================================================
+   PAGE 2 : RÉSERVATION ÉVÈNEMENT 18 NOVEMBRE
+   ========================================================= */
 .reservation-page {
     padding: 22px 5% 42px;
 }
@@ -646,6 +644,9 @@ footer {
     margin: 0;
 }
 
+/* =========================================================
+   RESPONSIVE MOBILE
+   ========================================================= */
 @media (max-width: 650px) {
     .mobile-bar {
         height: 68px;
@@ -670,7 +671,8 @@ footer {
         cursor: pointer;
     }
 
-    .menu-checkbox:checked + .menu-toggle {
+    .menu-checkbox:checked + .menu-toggle,
+    .menu-toggle[aria-expanded="true"] {
         color: #e6d9c9;
     }
 
@@ -694,7 +696,8 @@ footer {
         gap: clamp(8px, 3vw, 20px);
     }
 
-    body:has(#menu-checkbox:checked) #primary-navigation {
+    body:has(#menu-checkbox:checked) #primary-navigation,
+    .nav-links.open {
         display: flex;
         position: fixed;
         left: 0;
