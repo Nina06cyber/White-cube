@@ -17,7 +17,7 @@
 
     <main class="site">
 
-        <section class="exhibition section-pad" id="top">
+        <section class="section-pad" id="top">
             <nav class="nav">
                 <a class="brand" href="../index.html">WHITE CUBE</a>
                 <div class="nav-links" id="primary-navigation">
@@ -29,30 +29,47 @@
                 <span class="search" aria-hidden="true">⌕</span>
             </nav>
 
-            <div id="oeuvres">
-                <h1>EXPOSITION DE SARAH BURTON</h1>
-                <p class="date-line">DU 01 OCTOBRE AU 28 NOVEMBRE</p>
-                <p class="intro">
-                    Une série exclusive explorant le dialogue entre silhouettes sculpturales et paysages arides.<br>
-                    Tirages limités à 50 exemplaires, signés et numérotés par l'artiste.
-                </p>
+            <h1 class="expo-main-title" id="oeuvres">EXPOSITION DE SARAH BURTON</h1>
 
-                <div class="artworks">
-                    <article>
-                        <img src="../images/Unknown-1.jpeg" alt="Photographie South coast 2 par Sarah Burton">
-                        <h3>South coast 2</h3>
-                    </article>
-                    <article>
-                        <img src="../images/Unknown-2.jpeg" alt="Photographie Unfurl par Sarah Burton">
-                        <h3>Unfurl</h3>
-                    </article>
-                    <article>
-                        <img src="../images/Unknown-3.jpeg" alt="Photographie Daybed par Sarah Burton">
-                        <h3>Daybed</h3>
-                    </article>
+            <div class="expo-detail-grid">
+                <div class="expo-gallery-col">
+                    <input type="radio" name="artwork-select" id="art-1" class="artwork-radio" checked hidden>
+                    <input type="radio" name="artwork-select" id="art-2" class="artwork-radio" hidden>
+                    <input type="radio" name="artwork-select" id="art-3" class="artwork-radio" hidden>
+
+                    <div class="framed-artwork">
+                        <img class="main-art art-1" src="../images/Unknown-1.jpeg" alt="Photographie South coast 2 par Sarah Burton">
+                        <img class="main-art art-2" src="../images/Unknown-2.jpeg" alt="Photographie Unfurl par Sarah Burton">
+                        <img class="main-art art-3" src="../images/Unknown-3.jpeg" alt="Photographie Daybed par Sarah Burton">
+                    </div>
+
+                    <div class="artwork-thumbnails">
+                        <label for="art-1" class="thumb-btn thumb-1" aria-label="Afficher South coast 2">
+                            <img src="../images/Unknown-1.jpeg" alt="Miniature South coast 2">
+                        </label>
+                        <label for="art-2" class="thumb-btn thumb-2" aria-label="Afficher Unfurl">
+                            <img src="../images/Unknown-2.jpeg" alt="Miniature Unfurl">
+                        </label>
+                        <label for="art-3" class="thumb-btn thumb-3" aria-label="Afficher Daybed">
+                            <img src="../images/Unknown-3.jpeg" alt="Miniature Daybed">
+                        </label>
+                    </div>
                 </div>
 
-                <a class="oval-button centered" href="../index.html#contact">DEMANDER UN DOSSIER D'ŒUVRES</a>
+                <div class="expo-specs">
+                    <h2><strong>SARAH BURTON</strong> "Dialogues Silencieux"</h2>
+                    <p class="expo-dates">Du 01 Octobre au 28 Novembre</p>
+                    <p class="expo-desc">
+                        Une série exclusive explorant le dialogue entre silhouettes sculpturales et paysages arides.<br>
+                        Tirages limités à 30 exemplaires, numérotés et signés par l'artiste.
+                    </p>
+                    <ul class="expo-meta">
+                        <li><em>Format :</em> 80 × 120 cm</li>
+                        <li><em>Support :</em> Tirage pigmentaire Hahnemühle</li>
+                        <li><em>Prix :</em> 1 450 €</li>
+                    </ul>
+                    <a class="contact-gallery-link" href="../index.html#contact">CONTACTER LA GALERIE &nbsp;→</a>
+                </div>
             </div>
         </section>
 
