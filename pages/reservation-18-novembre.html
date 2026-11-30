@@ -10,13 +10,8 @@
 <body>
 
     <header class="mobile-bar">
-        <button
-            class="menu-toggle"
-            aria-label="Ouvrir le menu"
-            aria-expanded="false"
-            aria-controls="primary-navigation"
-            type="button"
-        >☰</button>
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox" hidden>
+        <label for="menu-checkbox" class="menu-toggle" aria-label="Ouvrir ou fermer le menu">☰</label>
         <span>Réservation 18 novembre</span>
     </header>
 
@@ -41,7 +36,7 @@
                 guidé par nos photographes invités. Places limitées.
             </p>
 
-            <form class="contact-form" onsubmit="event.preventDefault(); alert('Votre demande de réservation pour le 18 novembre a bien été prise en compte.');">
+            <form class="contact-form" action="#reservation" method="post">
                 <h2>INSCRIPTION À L'ATELIER</h2>
                 <label for="resa-name">Nom et prénom</label>
                 <input id="resa-name" name="name" type="text" autocomplete="name" placeholder="Ex. Camille Martin" required>
@@ -91,26 +86,5 @@
 
     </main>
 
-    <script>
-        const navLinks = document.querySelector('#primary-navigation');
-        const menuToggle = document.querySelector('.menu-toggle');
-
-        if (menuToggle && navLinks) {
-            menuToggle.addEventListener('click', () => {
-                const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-                menuToggle.setAttribute('aria-expanded', String(!isOpen));
-                menuToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
-                navLinks.classList.toggle('open', !isOpen);
-            });
-
-            document.querySelectorAll('.nav-links a').forEach(link => {
-                link.addEventListener('click', () => {
-                    navLinks.classList.remove('open');
-                    menuToggle.setAttribute('aria-expanded', 'false');
-                    menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
-                });
-            });
-        }
-    </script>
 </body>
 </html>
